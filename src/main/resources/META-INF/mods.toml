@@ -1,0 +1,43 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="otherworld_bugfixes"
+version="${file.jarVersion}"
+displayName="Otherworld Bugfixes"
+authors="Otherworld"
+description='''
+Fixes for bugs specific to the Otherworld modpack.
+- Friendly pets: pets, summons and familiars never target or damage their owner's FTB Teams teammates, and teammates can't hurt each other's pets.
+'''
+# Server-side only: players can join with or without this mod installed.
+displayTest="IGNORE_SERVER_VERSION"
+
+[[dependencies.otherworld_bugfixes]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.otherworld_bugfixes]]
+    modId="ftbteams"
+    mandatory=true
+    versionRange="[2001.3,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.otherworld_bugfixes]]
+    modId="irons_spellbooks"
+    mandatory=false
+    versionRange="[0,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.otherworld_bugfixes]]
+    modId="familiarslib"
+    mandatory=false
+    versionRange="[0,)"
+    ordering="AFTER"
+    side="BOTH"

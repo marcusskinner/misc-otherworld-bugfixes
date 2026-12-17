@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8.5",
+  "package": "com.otherworld.bugfixes.mixin",
+  "plugin": "com.otherworld.bugfixes.MixinPlugin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "FamiliarHurtMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}
